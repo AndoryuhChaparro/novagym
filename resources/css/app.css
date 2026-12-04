@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+:root {
+    --burgundy: #6E1F2B;
+    --purpura: #503870;
+    --azul: #1E40AF;
+    --fondo: #052948;
+    --fondo-profundo: #031A30;
+    --tarjeta: #0A3560;
+    --texto-principal: #FFFFFF;
+    --texto-secundario: rgba(255, 255, 255, 0.70);
+}
+
+html {
+    background-color: var(--fondo);
+    color: var(--texto-principal);
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--texto-principal);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.nova-degradado {
+    background-image: linear-gradient(135deg, var(--burgundy) 0%, var(--purpura) 52%, var(--azul) 100%);
+}
+
+.nova-foto-tratamiento {
+    filter: saturate(0.85) contrast(1.06);
+}
